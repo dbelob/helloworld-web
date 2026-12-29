@@ -14,7 +14,7 @@
     <name>HelloWorld Wicket</name>
 
     <properties>
-        <wicket.version>9.19.0</wicket.version>
+        <wicket.version>9.25.0</wicket.version>
     </properties>
 
     <build>
